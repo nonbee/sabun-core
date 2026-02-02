@@ -1,0 +1,4 @@
+lxml
+jsonpath-ng
+pyyaml
+requests
